@@ -1,0 +1,723 @@
+/* header start */
+header {
+    width: 100%;
+    height: 100px;
+    background: #fff;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.logo {
+    width: 186px;
+}
+
+.gnb {
+    width: 725px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 26px;
+}
+
+.side_menu {
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.login,
+.lang {
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+
+.login span,
+.lang span {
+    font-size:15px;
+    font-weight: 400;
+    line-height: 22px;
+    white-space:nowrap;
+}
+
+.search,
+.menu {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* section_1 start */
+.main_visual{
+    position:relative;
+    width:100%;
+    margin-top:100px;
+    overflow:hidden;
+}
+
+.visualSwiper .swiper-slide a{
+    display:block;
+    width:100%;
+    height:100%;
+}
+
+.pc_img,
+.mo_img{
+    width:100%;
+    height:100%;
+}
+
+.mo_img{
+    display:none;
+}
+
+.visual_control{
+    position:absolute;
+    right:50px;
+    bottom:40px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:10px 18px;
+    border-radius:50px;
+    background:rgba(15,22,40,.85);
+    color:#fff;
+    z-index:20;
+}
+
+.visual_control button{
+    color:#fff;
+    font-size:18px;
+}
+
+.current,
+.total{
+    font-size:15px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+/* section_2 start */
+.exhibition{
+    padding:80px 0;
+}
+
+/* PC */
+.ex_pc{
+    max-width: 1620px;
+    width: 100%;
+    display:flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    gap:32px;
+}
+
+.ex_card{
+    width: 100%;
+    height: auto;
+    flex: 1;
+}
+
+.ex_card h3{
+    margin-top:20px;
+    font-size:18px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+.ex_card p{
+    margin-top:17px;
+    color:#707070;
+    font-size:16px;
+    font-weight: 400;
+    line-height: 23px;
+}
+
+/* 모바일 */
+.ex_mobile,
+.ex_control,
+.mobile_card h3,
+.mobile_card p,
+.poster {
+    display:none;
+}
+
+/* section_3 start */
+.vr{
+    padding:80px 0;
+}
+
+.vr_pc{
+    display:flex;
+    gap:32px;
+}
+
+.vr_left{
+    flex:2;
+}
+
+.vr_right{
+    flex:1;
+    display:flex;
+    gap:24px;
+}
+
+.vr_left .poster,
+.vr_right .poster{
+    height:370px;  
+    overflow:hidden;
+}
+
+.vr_card{
+    flex:1;
+}
+
+.vr_bottom{
+    display:flex;
+    justify-content:space-between;
+}
+
+.vr_bottom a,
+.vr_title{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:18px;
+    margin-top: 18px;
+}
+
+.vr_bottom img,
+.vr_title img{
+    width:18px;
+    height:18px;
+    flex-shrink:0;
+}
+
+.vr_mobile{
+    display:none;
+}
+
+.vr_left .poster,
+.vr_card .poster {
+    display: block;
+}
+
+.vr_title_mo {
+    display: none;
+}
+
+.main_poster {
+    width: 970px;
+}
+
+/* section_4 start */
+.sec4_inner{
+    max-width: 1200px;
+    width: 100%;
+    height: auto;
+    margin:0 auto;
+    padding:0 20px;
+}
+
+.guide{
+    padding:80px 0;
+}
+
+.guide_pc{
+    height:220px;
+    display:flex;
+    align-items:center;
+    background:url("../img/guide_bg.jpg") no-repeat center/cover;
+}
+
+.guide_title{
+    width:30%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+}
+
+.guide_title h2{
+    font-size: 24px;
+    font-weight:800;
+    line-height: 35px;
+}
+
+.guide_menu{
+    flex:1;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+/* 세로선 */
+.guide_menu::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:10%;
+    width:1px;
+    height:80%;
+    background:rgba(255,255,255,.35);
+    justify-content:center;
+}
+
+.guide_menu img{
+    width:82px;
+}
+
+.guide_menu span{
+    margin-top:20px;
+    color:#fff;
+    font-size:18px;
+    font-weight:400;
+    line-height: 35px;
+}
+
+.guide_mobile {
+    display:none;
+}
+
+/* section_5 start */
+.reservation{
+    padding:80px 0;
+}
+
+.reservation .sec_title{
+    margin-bottom:60px;
+}
+
+/* PC */
+.reserve_item{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:30px 20px;
+
+    border-top:1px solid #ddd;
+}
+
+.reserve_item:last-child{
+
+    border-bottom:1px solid #ddd;
+}
+
+.reserve_info{
+
+    display:flex;
+    align-items:center;
+}
+
+.reserve_icon{
+    width:36px;
+}
+
+.reserve_title{
+    width:170px;
+    margin-left:40px;
+    font-size:18px;
+    font-weight:500;
+    line-height: 26px;
+}
+
+.reserve_text{
+    margin-left:50px;
+    font-size:16px;
+    font-weight: 400;
+    line-height:25px;
+}
+
+.reserve_btn{
+    display:flex;
+    gap:20px;
+}
+
+.btn_white{
+    width:210px;
+    height:60px;
+    border-radius:60px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    font-size:18px;
+    font-weight:500;
+    line-height: 26px;
+}
+
+.btn_blue{
+    width:150px;
+    height:60px;
+    border-radius:60px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    font-size:18px;
+    font-weight:500;
+    line-height: 26px;
+    background:#1B52A4;
+    color:#fff;
+}
+
+.btn_blue img,
+.btn_white img {
+    width: 10px;
+}
+
+.btn_white{
+    border:1px solid #999;
+}
+
+/* Mobile */
+.reservation_mobile{
+    display:none;
+}
+
+@media screen and (max-width:1024px){
+
+    header{
+        height:80px;
+        padding:0 20px;
+    }
+
+    .logo {
+        width: 150px;
+    }
+
+    .gnb {
+        width: 50%;
+        font-size: 12px;
+        line-height: 20px;
+    }
+
+    .side_menu{
+        gap:10px;
+    }
+
+    .login img,
+    .lang img,
+    .search img{
+        width: 20px;
+    }
+
+    .login span,
+    .lang span {
+        font-size:12px;
+        line-height: 20px;
+    }
+}
+/* 768 start */
+@media screen and (max-width:768px){
+
+    header{
+        height:60px;
+        padding:0 15px;
+    }
+
+    .logo{
+        width:140px;
+    }
+
+    .logo img{
+        width:100%;
+    }
+
+    .gnb{
+        display:none;
+    }
+
+    .login,
+    .lang,
+    .search{
+        display:none;
+    }
+
+    .side_menu{
+        width:auto;
+        gap:0;
+    }
+
+    .menu{
+        display:flex;
+        align-items:center;
+        justify-content:center;
+    }
+
+    .menu img{
+        width:24px;
+        height:auto;
+    }
+
+    /* section_1 */
+    .main_visual{
+        margin-top:60px;
+    }
+
+    .visualSwiper{
+        position:relative;
+    }
+
+    .pc_img{
+        display:none;
+    }
+
+    .mo_img{
+        display:block;
+    }
+
+    .pc_img,
+    .mo_img{
+        width:100%;
+        height:100%;
+        object-fit:cover;
+    }
+
+    .visual_control{
+        right:16px;
+        bottom:16px;
+        padding:2px 1px;
+        gap:8px;
+        border-radius:30px;
+    }
+
+    .visual_control button{
+        width:22px;
+        height:22px;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .visual_control i{
+        font-size:16px;
+    }
+
+    .current,
+    .total{
+        font-size:12px;
+        line-height:1;
+    }
+
+    /* section_2 */
+    .exhibition{
+        padding: 40px 0;
+    }
+
+    .ex_pc{
+        display:none;
+    }
+
+    .ex_mobile,
+    .ex_control,
+    .mobile_card h3,
+    .mobile_card p,
+    .poster {
+        display:block;
+    }
+
+    .ex_mobile .swiper-slide{
+        width:100%;
+    }
+
+    .poster{
+        width: 100%;
+        position:relative;
+    }
+
+    .poster .badge{
+        position:absolute;
+        top:0;
+        left:0;
+        margin:0;
+    }
+
+    .mobile_card h3{
+        margin-top:20px;
+        font-size:14px;
+        font-weight: 400;
+        line-height: 20px;
+    }
+
+    .mobile_card p{
+        margin-top:8px;
+        font-size:14px;
+        font-weight: 400;
+        line-height: 20px;
+        color:#707070;
+    }
+
+    .ex_control{
+        display:flex;
+        gap:12px;
+    }
+
+    /* section_3 */
+     .ex_mobile .mobile_card{
+        display:block;
+    }
+
+    .vr{
+        padding:40px 0;
+    }
+
+    .vr .more{
+        display:none;
+    }
+
+    .vr .ex_control{
+        display:flex;
+    }
+
+    .vr_pc{
+        display:none;
+    }
+
+    .vr_mobile{
+        display:block;
+        overflow:visible;
+    }
+
+    .vr_mobile .poster{
+        width:100%;
+        height:400px;   
+        overflow:hidden;
+        position:relative;
+    }
+
+    .vr_mobile .poster img{
+        width:100%;
+        height:100%;
+        object-fit:cover;
+        display:block;
+    }
+
+    .vr_title_mo {
+        display:flex;
+        align-items:center;
+        gap:8px;
+        margin-top:14px;
+        font-size:14px;
+    }
+
+    .vr_title_mo span{
+        flex:1;
+    }
+
+    .vr_title_mo img{
+        width:13px;
+        height:13px;
+        flex-shrink:0;
+    }
+
+    /* section_4 */
+    .guide{
+        padding:40px 0;
+    }
+
+    .guide_pc{
+        display:none;
+    }
+
+    .guide_mobile{
+        display:flex;
+        gap:12px;
+    }
+
+    .guide_card{
+        flex:1;
+        text-align:center;
+    }
+
+    .guide_icon{
+        width:100%;
+        aspect-ratio:1/1;
+        background:#1B52A4;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .guide_icon img{
+        width:52px;
+    }
+
+    .guide_card p{
+        margin-top:13px;
+        font-size:14px;
+        font-weight:600;
+        line-height: 20px;
+    }
+
+    /* section_5 */
+    .reservation{
+        padding:40px 0;
+    }
+
+    .reservation .sec_title{
+        margin-bottom:30px;
+    }
+
+    .reservation_pc{
+        display:none;
+    }
+
+    .reservation_mobile{
+        display:block;
+    }
+
+    .reserve_m_item{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:24px 0;
+        border-top:1px solid #ddd;
+    }
+
+    .reserve_m_item:last-child{
+        border-bottom:1px solid #ddd;
+    }
+
+    .reserve_left{
+        display:flex;
+        align-items:center;
+        gap:20px;
+    }
+
+    .reserve_left img{
+        width:48px;
+    }
+
+    .reserve_left h3{
+        font-size: 16px;
+        font-weight:500;
+        line-height: 23px;
+    }
+
+    .btn_blue{
+        width:113px;
+        height:36px;
+        font-size:14px;
+    }
+
+    .btn_white{
+        display:none;
+    }
+    /* sectin_5 end */
+
+}
